@@ -1,195 +1,699 @@
-<!DOCTYPE html>
-<html lang="en">
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-image: url('background.jpg');
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Roblogz</title>
-    <link rel="stylesheet" href="media.css">
-</head>
+}
 
-<body>
+header {
+    background-color: #ffffff;
+    width: 100%;
+    height: 51px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
 
+.block {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
 
+.buttons {
+    display: flex;
+    justify-content: center;
+}
 
+.hola {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
 
-    <header class="header2">
-        <div class="block">
-            <div class="logo"></div>
-            <img class="mobileicon" src="rblx_pfp.png" width="28px" height="28px">
-            <img class="robloxred" src="roblox red.png" alt="Logo" width="131.2" height="27">
+.hola a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 15px;
+    color: #242424;
+    margin-left: 22.02px;
+}
 
-            <img class="search_mobile" src="mobile_search.png">
-            <img class="notif_mobile" src="mobile_notif.png">
+.search {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background-color: #EDEEF1;
+    width: 309px;
+    height: 28px;
+    border-radius: 8px;
+    padding: 4px;
+    border: 1px solid #D3D5DC;
+}
 
-            <nav class="hola">
-                <a class="home" href="#">Home</a>
-                <a class="discover" href="#">Discover</a>
-                <a class="avatar" href="#">Avatar Shop</a>
-            </nav>
+.search input {
+    border: none;
+    background-color: transparent;
+    outline: none;
 
-            <div class="search">
-                <img src="search red.png" width="18" height="18">
-                <input type="text" placeholder="Search games, people, items...">
-            </div>
-            <div class="icons">
-                <img class="circle" src="rb circle.png" width="22px" height="16px">
-                <img class="notification" src="rb notifications.png" width="16px" height="20px">
-                <img class="setting" src="rb settings.png" width="20.1px" height="20px">
-                <img class="iconRB" src="rb avatar.png" width="30px" height="30px">
+}
 
-            </div>
-        </div>
-    </header>
-
-
-
-
-
-    <div class="main">
-        <div class="card">
-            <img class="img" src="62a5cf60a45e32a793f19bcbe1a63a4a7d817802.jpg" width="152.02" height="152px">
-            <div class="card-container">
-                <div class="title">Hello, PlayerOne!</div>
-                <img class="games2" src="forgames.png">
-                <div class="subtitle"> Ready for your next adventure? Your friends are currently exploring <br>
-                    Brookhaven
-                    and Blox Fruits. Jump back in!</div>
-
-
-
-
-                <br>
-
-                <button class="btn">
-                    <div class="level42">
-                        <img src="Icon.png">
-                        ㅤ12 Friends Online
-                    </div>
-                </button>
-                <button class="button">
-                    <div class="level42">
-                        <img src="Icon (1).png">
-                        ㅤLevel 42 Architect
-                    </div>
-                </button>
-            </div>
-        </div>
-    </div>
+.search img {
+    margin-left: 6px;
+}
 
 
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 8px;
+}
 
-
-    <div class="continue">Continue Playing</div>
-    <img class="continueplaying" src="continue_mobile.png">
-
-    <div class="all">See All</div>
-
-
-
-    <div class="games">
-        <div class="img_container">
-            <img class="image1" src="nightcastle.png" width="256px" height="144px">
-            <div class="online">
-                <img src="green.png">
-                24.5K Playing
-            </div>
-        </div>
-
-
-
-        <div class="img_container">
-            <img class="image2" src="brookhaven.png" width="256px" height="144px">
-            <div class="online">
-                <img src="green.png">
-                182.1K Playing
-            </div>
-        </div>
-
-
-
-
-        <div class="img_container">
-            <img class="image3" src="adoptme.png" width="256px" height="144px">
-            <div class="online">
-                <img src="green.png">
-                54.2K Playing
-            </div>
-        </div>
-
-
-
-
-        <div class="img_container">
-            <img class="image" src="tower.png" width="256px" height="144px">
-            <div class="online">
-                <img src="green.png">
-                12.8K Playing
-            </div>
-        </div>
-    </div>
+.icons img[src="zero.png"] {
+    margin-left: -5px;
+}
 
 
 
 
 
+.header2 {
+    width: 100%;
+    height: 64px;
+    background-color: #131313;
+}
 
-    <div class="continue">Recommended for You</div>
-    <div class="main1">
-        <div class="container3">
-            <img class="imagecastle" src="nightcity.png" width="286px" height="286px">
-            <div class="title3">City Life 2</div>
-            <div class="subtitle4">4.2K Active</div>
-            <div class="subtitle5">
-                <img class="likes" src="like.png" ㅤ98% width="10.5px" height="10px">
-                <p2 class="p2class">98%</p2>
-            </div>
-        </div>
+.header2 a {
+    color: #E5E2E1;
+}
 
 
+.icons [src="rb avatar.png"] {
+    border: 1px solid #5D3F3B;
+    border-radius: 50%;
+}
 
 
-        <div class="container3">
-            <img class="imagecastle" src="forest.png" width="286px" height="286px">
-            <div class="title3">Mystic Forest</div>
-            <div class="subtitle4">8.9K Active</div>
-            <div class="subtitle5">
-                <img class="likes" src="like.png" ㅤ98% width="10.5px" height="10px">
-                <p2 class="p2class">94%</p2>
-            </div>
-        </div>
+.header2 .search {
+    width: 512px;
+    height: 45px;
+    border: 1px solid #5D3F3B;
+    background-color: #353534;
+    border-radius: 8px;
+    margin-left: 76.49px;
+}
+
+.header2 .search {
+    color: white;
+}
+
+.header2 .icons {
+    margin-left: 76.5px;
+    gap: 24px;
+}
+
+
+.header2 .hola {
+    gap: 16px;
+}
+
+
+a.home {
+    color: #E5E2E1;
+    border-bottom: 2px solid #E2231A;
+    padding-bottom: 4px;
+    margin-top: 4px;
+}
+
+a.discover {
+    color: #E7BDB7;
+}
+
+a.avatar {
+    color: #E7BDB7;
+    padding-right: 31.1px;
+}
+
+.header2 .logo {
+    padding-left: 32px;
+}
+
+.search input {
+    width: 100%;
+    color: #E7BDB7;
+}
 
 
 
 
 
-        <div class="container3">
-            <img class="imagecastle" src="tycoon.png" width="286px" height="286px">
-            <div class="title3">Code Tycoon</div>
-            <div class="subtitle4">12.1K Active</div>
-            <div class="subtitle5">
-                <img class="likes" src="like.png" ㅤ98% width="10.5px" height="10px">
-                <p2 class="p2class">89%</p2>
-            </div>
-        </div>
+.main {
+    margin-left: 40px;
+    margin-top: 40px;
+    display: flex;
+}
+
+
+.card {
+    border-radius: 12px;
+    border: 1px solid #5D3F3B;
+    background-color: #2A2A2A;
+    display: flex;
+    align-items: center;
+    width: 1260px;
+    height: 248px;
+    gap: 19.32px;
+    padding-left: 23.95px;
+}
+
+
+.level42 {
+    width: 176.51998901367188px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+}
+
+
+.img {
+    border-radius: 16px;
+    border: 4px solid #131313;
+    transform: rotate(-10deg);
+}
+
+
+.title {
+    margin-left: 15px;
+    margin-top: 34px;
+    margin-bottom: 8px;
+    font-weight: 800;
+    line-height: 56px;
+    height: 56px;
+    font-size: 48px;
+    color: #E5E2E1;
+    padding-top: 1px;
+    padding-bottom: 5px;
+    line-height: 56px;
+    letter-spacing: -0.96px;
+    vertical-align: middle;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+
+.subtitle {
+    margin-left: 15px;
+    padding-bottom: 16px;
+    color: #E7BDB7;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn {
+    margin-bottom: 30px;
+    margin-left: 16px;
+    border-radius: 8px;
+    margin-top: 8px;
+    background-color: #201F1F;
+    border: 1px solid #5D3F3B;
+    color: #E5E2E1;
+}
+
+.button {
+
+    border-radius: 8px;
+    background-color: #201F1F;
+    border: 1px solid #5D3F3B;
+    color: #E5E2E1;
+}
+
+.btn img {
+    border-color: transparent;
+    transform: rotate(1deg);
+    width: 20px;
+    height: 20px;
+}
+
+.button img {
+    border-color: transparent;
+    transform: rotate(1deg);
+    width: 20px;
+    height: 20px;
+}
+
+.container2 {
+    margin-top: 85px;
+    background-color: #000000;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10px;
+    padding-right: 10px;
+    width: 236px;
+    height: 223px;
+    gap: 12px;
+}
+
+.container2 img {
+    position: relative;
+    margin-top: 10px;
+    width: 236px;
+    height: 144px;
+    border-radius: 12px;
+}
+
+
+.title2 {
+    position: absolute;
+    top: 510px;
+    vertical-align: middle;
+    line-height: 28px;
+    font-size: 20px;
+    margin-left: 10px;
+    color: #E5E2E1;
+}
+
+
+.subtitle2 {
+    border-radius: 4px;
+    position: absolute;
+    top: 468px;
+    margin-left: 8px;
+
+    background-color: #00000099;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    /* flex-direction: column; */
+    color: #FFFFFF;
+    font-size: 10px;
+}
+
+
+.subtitle2 img {
+    margin-top: 1px;
+    width: 8px;
+    height: 8px;
+}
+
+
+.subtitle3 {
+    position: absolute;
+    top: 540px;
+    margin-left: 30px;
+    line-height: 16px;
+    font-size: 12px;
+    color: #E7BDB7;
+}
+
+
+.container3 {
+    margin-top: 86px;
+    border-radius: 12px;
+    background-color: #2A2A2A;
+    width: 288px;
+    height: 363px;
+}
 
 
 
 
-        <div class="container3">
-            <img class="imagecastle" src="velocity.png" width="286px" height="286px">
-            <div class="title3">Velocity Nitro</div>
-            <div class="subtitle4">6.7K Active</div>
-            <div class="subtitle5">
-                <img class="likes" src="like.png" ㅤ98% width="10.5px" height="10px">
-                <p2 class="p2class">92%</p2>
-            </div>
-        </div>
-    </div>
+.continue {
+    margin-top: 48px;
+    margin-left: 40px;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: #E5E2E1;
+}
+
+.image {
+    border-radius: 12px;
+    margin-left: 230px;
+    margin-top: 24px;
+}
 
 
 
 
-</body>
 
-</html>
+.games {
+    display: grid;
+    grid-template-columns: 256px 256px 256px 256px;
+    gap: 24px;
+    margin-top: 24px;
+    margin-left: -16px;
+}
+
+.img_container {
+    margin-left: 40px;
+    position: relative;
+}
+
+.image {
+    border-radius: 12px;
+    margin-left: 0;
+    margin-top: 0;
+    width: 256px;
+    height: 144px;
+    display: block;
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.online {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+    height: 23px;
+    font-weight: 700;
+    font-size: 10px;
+    line-height: 15px;
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    background-color: #00000099;
+    backdrop-filter: blur(8px);
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: #FFFFFF;
+}
+
+.all {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 40px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #0066FF;
+}
+
+
+
+
+.p2class {
+    margin-left: 4px;
+}
+
+
+.container3 {
+    border: 1px solid #5D3F3B;
+    margin-left: 40px;
+    margin-top: 24px;
+    background-color: #2A2A2A;
+    width: 288px;
+    height: 363px;
+}
+
+
+.subtitle5 {
+    gap: 4px;
+    margin-left: 16px;
+    font-weight: 400;
+    font-size: 10px;
+    color: #E7BDB7;
+    line-height: 15px;
+}
+
+
+.title3 {
+    margin-top: 16px;
+    margin-left: 16px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #E5E2E1;
+    line-height: 20px;
+}
+
+
+.subtitle4 {
+    margin-right: 16px;
+    font-weight: 700;
+    font-size: 10px;
+    color: #E7BDB7;
+    line-height: 15px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.main1 {
+
+    display: grid;
+    grid-template-columns: 286px 286px 286px 286px;
+    gap: 17px;
+}
+
+.imagecastle {
+    border-radius: 12px 12px 0px 0px;
+}
+
+.mobileicon {
+    display: none
+}
+
+.search_mobile {
+    display: none;
+}
+
+.notif_mobile {
+    display: none;
+}
+
+.games2 {
+    display: none;
+}
+
+.continue {
+    margin-left: 20px;
+}
+
+.continueplaying {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 400px) {
+    .card-container {
+        position: relative;
+
+    }
+
+    .search {
+        display: none;
+    }
+
+
+    .hola {
+        display: none;
+    }
+
+
+
+    .search_mobile {
+        margin-right: 28px;
+        margin-left: 136px;
+        display: block;
+    }
+
+    .notif_mobile {
+        margin-left: -28px;
+        margin-right: 28px;
+        display: block;
+    }
+
+
+
+    .header {
+        width: 390px;
+        background-color: red;
+    }
+
+    .btn {
+        display: none;
+    }
+
+    .button {
+        display: none;
+    }
+
+    .subtitle {
+        display: none;
+    }
+
+    .setting {
+        display: none;
+    }
+
+    .iconRB {
+        display: none;
+    }
+
+
+
+    .robloxred {
+        width: 82px;
+        height: auto;
+    }
+
+
+    .card {
+        margin-left: -16px;
+        border: none;
+        width: 358px;
+        height: 104px;
+        border-left: 4px solid #E2231A;
+        border-radius: 12px;
+    }
+
+    .img {
+        display: none;
+    }
+
+    .title {
+        margin-top: 48px;
+        vertical-align: middle;
+        font-weight: 700;
+        line-height: 32px;
+        font-size: 24px;
+        letter-spacing: 0px;
+        width: 306px;
+        height: 32px;
+    }
+
+    .circle {
+        display: none;
+    }
+
+
+
+    .image1 {
+        width: 160px;
+        height: 160px;
+    }
+
+
+    .image2 {
+        width: 160px;
+        height: 160px;
+    }
+
+    .image3 {
+        width: 160px;
+        height: 160px;
+    }
+
+    .all {
+        display: none
+    }
+
+    .card {
+        margin-left: -20px;
+    }
+
+
+    .mobileicon {
+        margin-left: -16px;
+        margin-right: 14px;
+        display: block;
+        border-radius: 9999px;
+        border: 2px solid #E2231A
+    }
+
+    body {
+        background-image: none;
+        background-color: #111111;
+    }
+
+    .container3 {
+        background-color: transparent;
+        border: none;
+        margin-left: 16px;
+        width: 171px;
+        height: 213px;
+    }
+
+    .main1 {
+        display: grid;
+        grid-template-columns: 160px 160px;
+        gap: 16px;
+    }
+
+    .games {
+        display: grid;
+        grid-template-columns: 160px 160px 160px;
+    }
+
+    .image {
+        display: none;
+    }
+
+    .subtitle4 {
+        display: none;
+    }
+
+    .notification {
+        display: none;
+    }
+
+
+    .img_container {
+        width: 171px;
+        display: grid;
+        grid-template-columns: 160px 160px 160px;
+    }
+
+    .image1 {
+        border-radius: 12px;
+    }
+
+    .image2 {
+        border-radius: 12px;
+    }
+
+    .image3 {
+        border-radius: 12px;
+    }
+
+    .imagecastle {
+        width: 171px;
+        height: 213px;
+        border-radius: 12px;
+    }
+
+
+
+    .games2 {
+        position: absolute;
+        top: 35px;
+        margin-top: 0px;
+        right: 0px;
+        display: block;
+        opacity: 20%;
+    }
+
+.continueplaying {
+    display: block;
+    margin-left: 362px;
+}
+
+}
