@@ -347,6 +347,7 @@ a.avatar {
     grid-template-columns: 256px 256px 256px 256px;
     gap: 24px;
     margin-top: 24px;
+    margin-left: -16px;
 }
 
 .img_container {
@@ -465,31 +466,30 @@ a.avatar {
     display: none;
 }
 
-.red_mobile {
+.games2 {
     display: none;
 }
 
-.mobilecastle {
-    display: none;
-}
-
-.mobilebrook {
-    display: none;
-}
-
-.mobiladopt {
-    display: none;
-}
-
-.forgames {
-    display: none;
+.continue {
+    margin-left: 20px;
 }
 
 
 
 
 
-@media (max-width: 448px) {
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 400px) {
 
     .search {
         display: none;
@@ -499,6 +499,18 @@ a.avatar {
     .hola {
         display: none;
     }
+
+    .search_mobile {
+        margin-left: 136px;
+        display: block;
+    }
+
+    .notif_mobile {
+        margin-right: 28px;
+        display: block;
+    }
+
+
 
     .header {
         width: 390px;
@@ -526,7 +538,8 @@ a.avatar {
     }
 
     .notification {
-        display: none;
+        margin-left: 114px;
+        display: flex;
     }
 
     .robloxred {
@@ -541,7 +554,6 @@ a.avatar {
         width: 358px;
         height: 104px;
         border-left: 4px solid #E2231A;
-        background-color: #2A2A2A;
         border-radius: 12px;
     }
 
@@ -568,10 +580,6 @@ a.avatar {
         width: 160px;
         height: 160px;
     }
-
-
-
-
 
 
     .image1 {
@@ -612,100 +620,16 @@ a.avatar {
         background-color: #111111;
     }
 
-    .search_mobile {
-        margin-left: 172px;
-        display: block;
+    .container3 {
+        background-color: transparent;
+        border: none;
+        margin-left: 16px;
     }
 
-    .notif_mobile {
-        margin-right: 28px;
-        display: block;
+    .main1 {
+        display: grid;
+        grid-template-columns: 160px 160px;
+        gap: 16px;
+        
     }
-
-
-
-    .continue {
-        margin-left: 20px;
-    }
-
-.continue_mobile {
-    margin-right: 20px;
-    margin-left: 107px;
-}
-
-
-
-.img_container {
-    border-radius: 12px;
-    margin-left: 16px;
-}
-
-.image1 {
-    border-radius: 12px;
-}
-
-
-.image2 {
-    margin-left: -106px;
-    border-radius: 12px;
-}
-
-.image3 {
-    margin-left: -206px;
-    border-radius: 12px;
-}
-
-.online {
-    display: none;
-}
-
-
-
-
-.mobileblox {
-    margin-left: 8px;
-    margin-top: 8px;
-    display: block;
-    color: #E5E2E1;
-    font-weight: 600;
-    font-size: 14px;
-    letter-spacing: 0px;
-}
-
-.mobilebrook {
-    margin-left: -98px;
-    margin-top: 8px;
-    display: block;
-    color: #E5E2E1;
-    font-weight: 600;
-    font-size: 14px;
-    letter-spacing: 0px;
-}
-
-.mobileadopt {
-    margin-left: -206px;
-    margin-top: 8px;
-    display: block;
-    color: #E5E2E1;
-    font-weight: 600;
-    font-size: 14px;
-    letter-spacing: 0px;
-}
-
-.container3 {
-    margin-left: 16px;
-    border: none;
-    background-color: transparent;
-}
-
-.imagecastle {
-    width: 171px;
-    height: 213px;
-    border-radius: 12px;
-}
-
-.welcomeb {
-    color: #E7BDB7;
-}
-
 }
