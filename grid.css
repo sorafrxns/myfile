@@ -6,6 +6,8 @@
 
 
 .container {
+    margin-top: 85px;
+    margin-bottom: -85px;
     margin-left: 20px;
     background-color: #E1EDE6;
     width: 350px;
@@ -100,6 +102,7 @@
     justify-content: center;
     display: grid;
     grid-template-columns: 350px 350px 350px;
+    margin-bottom: 162px;
 }
 
 
@@ -153,4 +156,3 @@
     line-height: 100%;
     color: #598D66;
 }
-
