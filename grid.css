@@ -6,6 +6,8 @@
 
 
 .container {
+    padding-top: 20px;
+    margin-top: 85px;
     margin-bottom: -85px;
     margin-left: 20px;
     background-color: #E1EDE6;
