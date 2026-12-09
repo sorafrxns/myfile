@@ -811,4 +811,11 @@ a.avatar {
     position: relative;
     bottom: 62px;
 }
+
+.subtitle5 {
+    margin-left: 3px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
 }
