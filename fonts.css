@@ -1,0 +1,27 @@
+body {
+    font-family: "Henny Penny", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    color: rgb(92, 52, 107);
+    background-color: rgb(205, 221, 192);
+    
+}
+
+.h1-class {
+  font-family: "Mystery Quest", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.p-class {
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+}
