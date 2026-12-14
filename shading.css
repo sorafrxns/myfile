@@ -1,0 +1,102 @@
+body {
+    background: radial-gradient(ellipse, rgb(244, 245, 239), rgb(248, 243, 248));
+}
+
+
+.everything {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.one {
+    font-size: 30px;
+    box-shadow: 12px 12px 20px 12px rgb(184, 230, 123);
+    width: 60px;
+    color: rgb(157, 49, 167);
+    margin-bottom: 50px;
+}
+
+.two {
+    font-size: 30px;
+    box-shadow: -3px -3px 6px 9px rgb(127, 196, 37);
+    width: 60px;
+    color: rgb(193, 39, 207);
+    margin-bottom: 50px;
+}
+
+.three {
+    font-size: 30px;
+    box-shadow: 1px 1px 29px 12px rgb(140, 109, 155); /* тень за блоком */
+    width: 60px;
+    color: rgb(57, 48, 58);
+    margin-bottom: 50px;
+}
+
+
+
+.everything2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 44px;
+}
+
+.h1-class {
+    color: rgb(36, 35, 37);
+    text-shadow: 7px 7px 3px rgb(179, 185, 189); /* тень за текстом */
+}
+
+.h1-class2 {
+    color: rgb(78, 44, 27);
+    text-shadow: -10px -10px 11px rgb(255, 161, 177);
+}
+
+.h2-class {
+    color: purple;
+    text-shadow: 2px 2px 9px rgb(145, 255, 0);
+}
+
+.h2-class2 {
+    color: rgb(105, 67, 36);
+    text-shadow: 8px 8px 20px rgb(33, 46, 107);
+}
+
+
+
+
+.containers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.container {
+    font-size: 25px;
+    color: rgb(228, 213, 213);
+    background: linear-gradient(to left, rgb(95, 28, 28), rgb(252, 199, 208));
+    /* градиент идет налево (to left) ^ */
+    text-shadow: 3px 3px 3px rgb(252, 199, 208);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container2 {
+    margin-top: 20px;
+    font-size: 25px;
+    color: #daecec;
+    font-weight: 700;
+    text-shadow: 3px 3px 2px rgb(111, 101, 150);
+    background: radial-gradient(circle, rgb(146, 241, 213), rgb(173, 226, 130), rgb(241, 255, 192));
+    /* градиент в форме круга (circle) ^  */
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
