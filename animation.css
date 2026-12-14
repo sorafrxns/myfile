@@ -1,0 +1,52 @@
+.class-1 {
+    transform: rotate(50deg);
+    /* переворачивает текст */
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(71, 25, 25);
+}
+
+.class-2 {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: scale(8);
+    /* меняет размер */
+    color: rgb(71, 25, 25);
+}
+
+.class-3 {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(30px);
+    /* перемещает */
+    color: rgb(71, 25, 25);
+}
+
+.class-4 {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: skew(122deg);
+    /* наклоняет */
+    color: rgb(71, 25, 25);
+}
+
+.class-4 {
+    background-color: rgb(138, 196, 136);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    transition: background-color 0.3s ease;
+   }
+   
+   .class-4:hover {
+    background-color: rgb(166, 97, 184);
+   }
+   
