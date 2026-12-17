@@ -1,0 +1,112 @@
+.recommend {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: -0.32px;
+    vertical-align: middle;
+    color: #E5E2E1;
+    background-color: #111111;
+    width: 1200px;
+    height: 828px;
+}
+
+.games {
+    gap: 17px;
+    margin-left: 11px;
+    display: grid;
+    grid-template-columns: 283px 283px 283px 283px;
+}
+
+.main1 {
+    display: grid;
+    grid-template-columns: 283px 283px 283px 283px;
+    gap: 17px;
+    margin-left: 11px;
+}
+
+
+.nightcity {
+    border: 1px solid #5D3F3B;
+    border-radius: 12px 12px;
+}
+
+.forest {
+    border: 1px solid #5D3F3B;
+    border-radius: 12px;
+}
+
+.tycoon {
+    border: 1px solid #5D3F3B;
+    border-radius: 12px;
+}
+
+.velocity {
+    border: 1px solid #5D3F3B;
+    border-radius: 12px;
+}
+
+.nightcastle {
+    border: 1px solid #5D3F3B;
+    border-radius: 12px;
+}
+
+.brookhaven {
+    border: 1px solid #5D3F3B;
+    border-radius: 12px;
+    
+}
+
+.adoptme {
+    border: 1px solid #5D3F3B;
+    border-radius: 12px;
+}
+
+.tower {
+    border: 1px solid #5D3F3B;
+    border-radius: 12px;
+}
+
+.title3 {
+    color: #E5E2E1;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+
+.bloxf {
+    color: #E5E2E1;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+
+.brookh {
+    color: #E5E2E1;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+
+.online {
+    color: #E7BDB7;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+
+.p2class {
+    color: #E7BDB7;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
