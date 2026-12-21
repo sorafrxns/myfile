@@ -33,13 +33,13 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    transform: skew(122deg);
+    transform: skew(130deg);
     /* наклоняет */
     color: rgb(71, 25, 25);
 }
 
 .class-4 {
-    background-color: rgb(138, 196, 136);
+    background-color: rgb(186, 226, 111);
     color: white;
     padding: 10px 20px;
     border: none;
@@ -47,6 +47,34 @@
    }
    
    .class-4:hover {
-    background-color: rgb(166, 97, 184);
+    background-color: rgb(114, 228, 199);
    }
-   
+
+   .class-5 {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       color: rgb(239, 250, 208);
+       font-family: monospace;
+    text-shadow: 2px 2px 2px rgb(86, 78, 119);
+    background: linear-gradient(to left, rgb(71, 211, 169), rgb(189, 130, 201));
+  
+    animation: spin 2s;
+ }
+
+ @keyframes spin {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+ }
+ 
+ 
+ 
+ 
+ 
+ 
