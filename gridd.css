@@ -1,6 +1,6 @@
 .recommend {
     font-weight: 700;
-    font-size: 32px;
+    font-size: 14px;
     line-height: 40px;
     letter-spacing: -0.32px;
     vertical-align: middle;
@@ -8,6 +8,12 @@
     background-color: #111111;
     width: 1200px;
     height: 828px;
+}
+
+.container3 {
+    background-color: #201F1F;
+    border-radius: 12px;
+    border: 1px solid #5D3F3B;
 }
 
 .games {
@@ -21,77 +27,42 @@
     display: grid;
     grid-template-columns: 283px 283px 283px 283px;
     gap: 17px;
-    margin-left: 11px;
 }
 
 
 .nightcity {
-    border: 1px solid #5D3F3B;
-    border-radius: 12px 12px;
+    border-radius: 12px 12px 0 0;
 }
 
 .forest {
-    border: 1px solid #5D3F3B;
-    border-radius: 12px;
+    border-radius: 12px 12px 0 0;
 }
 
 .tycoon {
-    border: 1px solid #5D3F3B;
-    border-radius: 12px;
+    border-radius: 12px 12px 0 0;
 }
 
 .velocity {
-    border: 1px solid #5D3F3B;
-    border-radius: 12px;
+    border-radius: 12px 12px 0 0;
 }
 
 .nightcastle {
-    border: 1px solid #5D3F3B;
-    border-radius: 12px;
+    border-radius: 12px 12px 0 0;
 }
 
 .brookhaven {
-    border: 1px solid #5D3F3B;
-    border-radius: 12px;
-    
+    border-radius: 12px 12px 0 0;
+
 }
 
-.adoptme {
-    border: 1px solid #5D3F3B;
-    border-radius: 12px;
+.adopt {
+    border-radius: 12px 12px 0 0;
 }
 
 .tower {
-    border: 1px solid #5D3F3B;
-    border-radius: 12px;
+    border-radius: 12px 12px 0 0;
 }
 
-.title3 {
-    color: #E5E2E1;
-    font-weight: 600;
-    font-size: 14px;
-    line-height: 20px;
-    letter-spacing: 0px;
-    vertical-align: middle;
-}
-
-.bloxf {
-    color: #E5E2E1;
-    font-weight: 600;
-    font-size: 14px;
-    line-height: 20px;
-    letter-spacing: 0px;
-    vertical-align: middle;
-}
-
-.brookh {
-    color: #E5E2E1;
-    font-weight: 600;
-    font-size: 14px;
-    line-height: 20px;
-    letter-spacing: 0px;
-    vertical-align: middle;
-}
 
 .online {
     color: #E7BDB7;
@@ -102,11 +73,3 @@
     vertical-align: middle;
 }
 
-.p2class {
-    color: #E7BDB7;
-    font-weight: 600;
-    font-size: 14px;
-    line-height: 20px;
-    letter-spacing: 0px;
-    vertical-align: middle;
-}
