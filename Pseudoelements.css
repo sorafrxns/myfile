@@ -1,0 +1,82 @@
+.p-class1::before { /* добавляет содержимое перед текстом */
+    font-weight: 900;
+    display: block;
+    content: "It's";
+    color: #b71919;
+    font-size: 25px;
+}
+
+.p-class2::before {
+    font-weight: 200;
+    display: block;
+    content: "Kazakhstan";
+    color: #5f2929;
+    font-size: 20px;
+}
+
+.p-class3::before {
+    font-weight: 200;
+    display: block;
+    content: "i don't";
+    color: #2b1818;
+    font-size: 10px;
+}
+
+.h1-class1 {
+    color: rgb(14, 41, 100);
+}
+
+.h1-class1::after {    /* добавляет содержимое после текста */
+    font-weight: 800;
+    display: block;
+    content: "⛄︎";
+    color: #1c1286;
+}
+
+.h2-class1 {
+    color: rgb(21, 91, 153);
+}
+
+.h2-class1::after {
+    display: block;
+    content: ".˚❆ .";
+    color: #5ebae9;
+    text-shadow: #75d2e5 1px 1px 11px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.pseudoelements {
+    color: #1c1286;
+}
+
+.pseudoelements::after {
+    font-weight: 900;
+    color: #281f91;
+    content: " ꒱";
+}
+
+.pseudoelements::before {
+    font-weight: 900;
+    color: #281f91;
+    content: "꒰ ";
+}
+
+.pseudoelements2 {
+    font-size: 20px;
+    color: rgb(105, 119, 213);
+    border: 2px solid #474192;
+    padding: 10px;
+    width: 110px;
+    margin-top: 15px;
+}
+
+.pseudoelements2::after {
+    font-weight: 500;
+    content: " 𓊇";
+}
+
+.pseudoelements2::before {
+    font-weight: 500;
+    content: "𓊆 ";
+}
