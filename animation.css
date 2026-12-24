@@ -23,7 +23,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    transform: translate(30px);
+    transform: translate(30px, 20px);
     /* перемещает */
     color: rgb(71, 25, 25);
 }
@@ -36,6 +36,7 @@
     transform: skew(130deg);
     /* наклоняет */
     color: rgb(71, 25, 25);
+
 }
 
 .class-4 {
@@ -43,38 +44,36 @@
     color: white;
     padding: 10px 20px;
     border: none;
-    transition: background-color 0.3s ease;
-   }
-   
-   .class-4:hover {
-    background-color: rgb(114, 228, 199);
-   }
+    transition: all 0.5s ease-out;
+}
 
-   .class-5 {
-       display: flex;
-       align-items: center;
-       justify-content: center;
-       color: rgb(239, 250, 208);
-       font-family: monospace;
+.class-4:hover {
+
+    transform: scale(2);  /* увеличивает */
+    background-color: rgb(114, 228, 199);
+}
+
+.class-5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(239, 250, 208);
+    font-family: monospace;
     text-shadow: 2px 2px 2px rgb(86, 78, 119);
     background: linear-gradient(to left, rgb(71, 211, 169), rgb(189, 130, 201));
-  
-    animation: spin 2s;
- }
 
- @keyframes spin {
+    animation: spin 2s 1s infinite;     /* запуск анимации */
+}
+
+@keyframes spin {    /* этап анимации */
     from {
         transform: translateX(-100%);
-        opacity: 0;
+        opacity: 0;  /* прозрачность */
     }
+
     to {
         transform: translateX(0);
         opacity: 1;
     }
- }
- 
- 
- 
- 
- 
- 
+}
+
